@@ -1,0 +1,1271 @@
+<!-- ... existing code ... -->
+    <title>Joshim Ahmmed Diganta | Senior Video Editor, Filmmaker & Medalist</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Hind Siliguri for Bengali -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        bengali: ['"Hind Siliguri"', 'sans-serif'],
+                    },
+                    colors: {
+                        dark: {
+                            950: '#06070b',
+                            900: '#090a0f',
+                            800: '#12151f',
+                            700: '#1c2130',
+                        },
+                        cyanAccent: '#00d2ff',
+                        goldAccent: '#f59e0b',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #090a0f;
+            color: #f3f4f6;
+            overflow-x: hidden;
+        }
+        .font-bengali {
+            font-family: 'Hind Siliguri', sans-serif;
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #090a0f;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1c2130;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00d2ff;
+        }
+        /* Glassmorphism */
+        .glass {
+            background: rgba(18, 21, 31, 0.78);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .glass-card {
+            background: linear-gradient(145deg, rgba(18, 21, 31, 0.92), rgba(9, 10, 15, 0.96));
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(0, 210, 255, 0.42);
+            transform: translateY(-4px);
+            box-shadow: 0 18px 36px -12px rgba(0, 210, 255, 0.16);
+        }
+        /* Gradient Text */
+        .text-gradient-cyan {
+            background: linear-gradient(135deg, #ffffff 20%, #00d2ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .text-gradient-gold {
+            background: linear-gradient(135deg, #fde68a 0%, #f59e0b 55%, #d97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        /* Subtle Glow Backgrounds */
+        .hero-glow {
+            background: radial-gradient(circle at 75% 30%, rgba(245, 158, 11, 0.14) 0%, transparent 48%),
+                        radial-gradient(circle at 20% 80%, rgba(0, 210, 255, 0.12) 0%, transparent 48%);
+        }
+        /* Film Strip Perforation Effect */
+        .film-border {
+            background-image: repeating-linear-gradient(
+                to right,
+                transparent 0px,
+                transparent 12px,
+                rgba(255,255,255,0.09) 12px,
+                rgba(255,255,255,0.09) 20px
+            );
+        }
+        /* Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: all 0.7s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-cyanAccent selection:text-dark-900">
+
+    <!-- ==================== NAVIGATION BAR ==================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20 gap-3">
+                <!-- JAD Monogram Logo -->
+                <a href="#home" class="flex items-center gap-3 group shrink-0">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-cyanAccent via-blue-500 to-goldAccent p-[2px] shadow-lg shadow-cyanAccent/20 group-hover:scale-105 transition-transform">
+                        <div class="w-full h-full bg-dark-900 rounded-[10px] flex items-center justify-center">
+                            <span class="font-extrabold text-lg tracking-wider text-white">JA<span class="text-cyanAccent">D</span></span>
+                        </div>
+                    </div>
+                    <div class="hidden sm:block">
+                        <span class="block font-bold text-white tracking-wide text-sm lg:text-base leading-none">JOSHIM DIGANTA</span>
+                        <span class="block text-[11px] text-cyanAccent tracking-widest uppercase mt-1">Visual Storyteller</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium text-gray-300">
+                    <a href="#home" class="hover:text-cyanAccent transition-colors">Home</a>
+                    <a href="#story" class="hover:text-cyanAccent transition-colors">About & Story</a>
+                    <a href="#abilympics" class="hover:text-goldAccent transition-colors flex items-center gap-1.5">
+                        <svg class="w-4 h-4 text-goldAccent" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L15 8L21 9L16.5 14L17.5 20L12 17L6.5 20L7.5 14L3 9L9 8L12 2Z"/></svg>
+                        Abilympics 2023
+                    </a>
+                    <a href="#work" class="hover:text-cyanAccent transition-colors">Filmography & Work</a>
+                    <a href="#experience" class="hover:text-cyanAccent transition-colors">Experience & Skills</a>
+                    <a href="#contact" class="hover:text-cyanAccent transition-colors">Contact</a>
+                </nav>
+
+                <!-- Top-Right Global Bilingual Switcher + Mobile Menu Button -->
+                <div class="flex items-center gap-2.5">
+                    <div class="inline-flex p-1 rounded-xl bg-dark-800 border border-gray-700/90 shadow-inner" role="group" aria-label="Language Switcher">
+                        <button type="button" id="nav-lang-en" onclick="setSiteLanguage('en')" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-cyanAccent text-dark-950 transition-all">
+                            English
+                        </button>
+                        <button type="button" id="nav-lang-bn" onclick="setSiteLanguage('bn')" class="px-3 py-1.5 rounded-lg text-xs font-bold text-gray-300 hover:text-white font-bengali transition-all">
+                            বাংলা
+                        </button>
+                    </div>
+
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl bg-dark-800 border border-gray-700 text-gray-200 hover:text-cyanAccent focus:outline-none">
+                        <svg id="menu-open-icon" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                        <svg id="menu-close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-dark-900/98 border-b border-gray-800 px-6 pt-3 pb-6 space-y-2.5">
+            <a href="#home" class="block py-2 text-gray-200 hover:text-cyanAccent font-medium mobile-link">Home</a>
+            <a href="#story" class="block py-2 text-gray-200 hover:text-cyanAccent font-medium mobile-link">About & Story (জীবনগল্প)</a>
+            <a href="#abilympics" class="block py-2 text-goldAccent font-semibold mobile-link">Abilympics France 2023 Gallery</a>
+            <a href="#work" class="block py-2 text-gray-200 hover:text-cyanAccent font-medium mobile-link">Filmography & Work</a>
+            <a href="#experience" class="block py-2 text-gray-200 hover:text-cyanAccent font-medium mobile-link">Experience & Skills</a>
+            <a href="#contact" class="block mt-3 text-center py-3 rounded-xl bg-cyanAccent text-dark-950 font-bold mobile-link">Contact Me</a>
+        </div>
+    </header>
+
+    <!-- ==================== 1. HERO SECTION ==================== -->
+    <section id="home" class="relative min-h-screen flex items-center pt-28 pb-16 hero-glow overflow-hidden">
+        <!-- Decorative Grid Overlay -->
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#ffffff06_1px,transparent_1px),linear-gradient(to_bottom,#ffffff06_1px,transparent_1px)] bg-[size:44px_44px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Column: Intro & CTAs -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <!-- Floating Prestige Badge -->
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-goldAccent/15 border border-goldAccent/40 text-amber-300 text-xs sm:text-sm font-semibold shadow-lg shadow-goldAccent/10">
+                        <svg class="w-4 h-4 text-goldAccent shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L14.8 8.2L21.5 9.1L16.6 13.8L17.8 20.5L12 17.3L6.2 20.5L7.4 13.8L2.5 9.1L9.2 8.2L12 2Z"/></svg>
+                        <span class="lang-en">Bronze Medalist — 10th International Abilympics, Metz, France 2023</span>
+                        <span class="lang-bn hidden font-bengali">ব্রোঞ্জ পদকজয়ী — ১০ম আন্তর্জাতিক অ্যাবিলিম্পিক্স, মেটজ, ফ্রান্স ২০২৩</span>
+                    </div>
+
+                    <div>
+                        <p class="text-cyanAccent font-semibold tracking-widest uppercase text-xs sm:text-sm mb-2">
+                            জসীম আহমেদ দিগন্ত • Visual Storyteller
+                        </p>
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight text-gradient-cyan">
+                            Joshim Ahmmed Diganta
+                        </h1>
+                    </div>
+
+                    <!-- Highlighted Roles Bar -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2 text-xs sm:text-sm font-bold">
+                        <span class="px-3.5 py-1.5 rounded-lg bg-dark-800 border border-cyanAccent/40 text-cyanAccent">Senior Video Editor</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-dark-800 border border-gray-700 text-white">Filmmaker</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-dark-800 border border-gray-700 text-white">Multimedia Journalist</span>
+                        <span class="px-3.5 py-1.5 rounded-lg bg-dark-800 border border-goldAccent/40 text-amber-300">International Bronze Medalist</span>
+                    </div>
+
+                    <!-- Bio (English & Bengali synced) -->
+                    <p class="lang-en text-gray-300 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        Passionate storyteller and creator specializing in transforming raw footage into captivating visual narratives across broadcast television, feature films, drama, documentaries, and digital media. Serving as <strong class="text-white">Senior Video Editor at Nagorik Television</strong> with 15+ years of media excellence.
+                    </p>
+                    <p class="lang-bn hidden font-bengali text-gray-200 text-lg sm:text-xl leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        টেলিভিশন ব্রডকাস্ট, পূর্ণদৈর্ঘ্য চলচ্চিত্র, নাটক, প্রামাণ্যচিত্র ও ডিজিটাল মিডিয়ায় ১৫ বছরেরও বেশি অভিজ্ঞতাসম্পন্ন একজন নিবেদিতপ্রাণ ভিজ্যুয়াল স্টোরিটেলার। বর্তমানে <strong class="text-white">নাগরিক টেলিভিশনে সিনিয়র ভিডিও এডিটর</strong> হিসেবে কর্মরত এবং ফ্রান্সে আন্তর্জাতিক অ্যাবিলিম্পিক্সে বাংলাদেশের হয়ে ব্রোঞ্জ পদকজয়ী।
+                    </p>
+
+                    <!-- Primary Action Buttons + Verified Social Links -->
+                    <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3.5 pt-2">
+                        <a href="#work" class="px-7 py-3.5 rounded-xl bg-gradient-to-r from-cyanAccent to-blue-500 text-dark-950 font-bold text-sm sm:text-base shadow-lg shadow-cyanAccent/25 hover:shadow-cyanAccent/40 hover:scale-[1.02] transition-all flex items-center gap-2">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                            <span class="lang-en">Explore My Work</span>
+                            <span class="lang-bn hidden font-bengali">আমার কাজ দেখুন</span>
+                        </a>
+                        <a href="#story" class="px-7 py-3.5 rounded-xl bg-dark-800 hover:bg-dark-700 border border-gray-700 text-white font-semibold text-sm sm:text-base transition-all flex items-center gap-2">
+                            <svg class="w-4 h-4 text-goldAccent" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+                            <span class="lang-en">Read My Story</span>
+                            <span class="lang-bn hidden font-bengali">আমার গল্প পড়ুন</span>
+                        </a>
+
+                        <!-- Social Icon Links -->
+                        <div class="flex items-center gap-2.5 pl-1">
+                            <a href="https://www.facebook.com/joshim.a.diganta/" target="_blank" rel="noopener noreferrer" aria-label="Facebook Profile" title="Facebook" class="w-11 h-11 rounded-xl bg-dark-800 border border-gray-700 hover:border-blue-500 hover:bg-blue-500/15 text-gray-200 hover:text-blue-400 flex items-center justify-center transition-all">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+                            </a>
+                            <a href="https://www.linkedin.com/in/joshim-ahmmed-diganta-042aa6223/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" title="LinkedIn" class="w-11 h-11 rounded-xl bg-dark-800 border border-gray-700 hover:border-cyanAccent hover:bg-cyanAccent/15 text-gray-200 hover:text-cyanAccent flex items-center justify-center transition-all">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                            </a>
+                            <a href="https://www.youtube.com/@joshimahmmed" target="_blank" rel="noopener noreferrer" aria-label="YouTube Channel" title="YouTube" class="w-11 h-11 rounded-xl bg-dark-800 border border-gray-700 hover:border-red-500 hover:bg-red-500/15 text-gray-200 hover:text-red-500 flex items-center justify-center transition-all">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Quick Key Metrics -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-gray-800/80 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-white">15+</div>
+                            <div class="text-xs text-gray-400 mt-0.5">Years in Broadcast</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-cyanAccent">60+</div>
+                            <div class="text-xs text-gray-400 mt-0.5">Films, Dramas & TVCs</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-goldAccent">3rd</div>
+                            <div class="text-xs text-gray-400 mt-0.5">World Abilympics (France)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Hero Feature Photo (IMG_6445.jpg - Draped in Bangladesh Flag) -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-md">
+                        <!-- Bronze-Gold & Cyan Ambient Glow -->
+                        <div class="absolute -inset-2.5 rounded-3xl bg-gradient-to-tr from-goldAccent/45 via-amber-500/20 to-cyanAccent/35 blur-xl opacity-80"></div>
+                        
+                        <!-- Main Hero Photo Card -->
+                        <div class="relative rounded-3xl overflow-hidden bg-dark-800 border-2 border-goldAccent/50 shadow-2xl">
+                            <div class="h-3 film-border bg-dark-950 border-b border-gray-800"></div>
+                            <div class="relative aspect-[4/3] overflow-hidden bg-dark-900 group cursor-pointer" onclick="openLightbox(0)">
+                                <img 
+                                    src="IMG_6445.jpg" 
+                                    alt="Joshim Ahmmed Diganta draped in the Bangladesh flag at 10th International Abilympics France 2023" 
+                                    class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                                    onerror="this.onerror=null; this.src='https://placehold.co/800x600/12151f/f59e0b?text=Joshim+Ahmmed+Diganta+%E2%80%A2+Bangladesh+Flag+France+2023';"
+                                >
+                                <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-transparent to-transparent opacity-85"></div>
+                                
+                                <!-- Top-Right Live Rec Tag -->
+                                <div class="absolute top-3 right-3 px-2.5 py-1 rounded-md bg-dark-950/80 backdrop-blur-md border border-white/10 text-white text-[10px] font-bold tracking-wider uppercase flex items-center gap-1.5">
+                                    <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span> METZ • FRANCE
+                                </div>
+
+                                <!-- Floating Bronze Medalist Caption -->
+                                <div class="absolute bottom-3 left-3.5 right-3.5">
+                                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-dark-950/90 backdrop-blur-md border border-goldAccent/50 text-amber-300 text-xs font-bold shadow-md">
+                                        <svg class="w-3.5 h-3.5 text-goldAccent" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L14.8 8.2L21.5 9.1L16.6 13.8L17.8 20.5L12 17.3L6.2 20.5L7.4 13.8L2.5 9.1L9.2 8.2L12 2Z"/></svg>
+                                        Bronze Medalist • France 2023
+                                    </span>
+                                    <p class="text-white text-xs sm:text-sm font-medium mt-1.5 drop-shadow">
+                                        Proudly representing Bangladesh on the global stage
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Bottom Profile Bar -->
+                            <div class="p-4 sm:p-5 flex items-center justify-between gap-3 bg-dark-800/95">
+                                <div class="flex items-center gap-3.5 min-w-0">
+                                    <div class="w-14 h-14 rounded-2xl overflow-hidden border-2 border-cyanAccent shrink-0 bg-dark-900 shadow-md">
+                                        <img 
+                                            src="joshim-portrait.jpg" 
+                                            alt="Joshim Ahmmed Diganta Portrait" 
+                                            class="w-full h-full object-cover"
+                                            onerror="this.onerror=null; this.src='https://placehold.co/200x200/090a0f/00d2ff?text=JAD';"
+                                        >
+                                    </div>
+                                    <div class="min-w-0">
+                                        <h2 class="text-white font-bold text-sm sm:text-base truncate">Joshim Ahmmed Diganta</h2>
+                                        <p class="text-cyanAccent text-xs font-medium truncate">Senior Video Editor • Nagorik TV</p>
+                                        <p class="text-gray-400 text-[11px] mt-0.5 truncate">ICT Publishing Bronze Medalist</p>
+                                    </div>
+                                </div>
+                                <a href="#abilympics" class="px-3 py-2 rounded-xl bg-goldAccent/15 border border-goldAccent/40 text-amber-300 hover:bg-goldAccent hover:text-dark-950 text-xs font-bold transition-all shrink-0">
+                                    Photos
+                                </a>
+                            </div>
+                            <div class="h-3 film-border bg-dark-950 border-t border-gray-800"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 2. 10TH INTERNATIONAL ABILYMPICS FRANCE 2023 SHOWCASE & GALLERY ==================== -->
+    <section id="abilympics" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            
+            <!-- Championship Banner Card -->
+            <div class="relative rounded-3xl overflow-hidden border border-goldAccent/40 bg-gradient-to-r from-dark-800 via-[#1a160e] to-dark-800 p-7 sm:p-10 lg:p-12 shadow-2xl mb-12">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+                    <div class="lg:col-span-2 flex justify-center lg:justify-start">
+                        <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-gradient-to-br from-amber-300 via-goldAccent to-amber-700 p-[2px] shadow-xl shadow-goldAccent/25">
+                            <div class="w-full h-full bg-dark-950 rounded-[22px] flex flex-col items-center justify-center text-center p-2">
+                                <svg class="w-9 h-9 text-goldAccent mb-1" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L14.8 8.2L21.5 9.1L16.6 13.8L17.8 20.5L12 17.3L6.2 20.5L7.4 13.8L2.5 9.1L9.2 8.2L12 2Z"/></svg>
+                                <span class="text-[11px] font-extrabold uppercase tracking-wider text-amber-200">Bronze</span>
+                                <span class="text-[10px] text-gray-400">3rd Place</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 text-center lg:text-left space-y-3">
+                        <div class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-goldAccent">
+                            <span>Global Achievement for Bangladesh</span>
+                            <span>•</span>
+                            <span>Metz, France</span>
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white">
+                            10th International Abilympics <span class="text-gradient-gold">France 2023</span>
+                        </h2>
+                        <p class="lang-en text-gray-300 text-sm sm:text-base leading-relaxed">
+                            Representing Bangladesh in Metz, France, Joshim Ahmmed Diganta won the prestigious <strong class="text-white">Bronze Medal (3rd Position) in the ICT Category (Publishing Edition)</strong>, competing against top international champions from <strong class="text-goldAccent">44 countries across 48 skill categories</strong>.
+                        </p>
+                        <p class="lang-bn hidden font-bengali text-gray-200 text-base sm:text-lg leading-relaxed">
+                            ফ্রান্সের মেটজ সিটিতে আয়োজিত ১০ম আন্তর্জাতিক অ্যাবিলিম্পিক্সে ৪৪টি দেশের ৪৮টি ক্যাটাগরির প্রতিযোগীদের মাঝে <strong class="text-white">আইসিটি ক্যাটাগরির পাবলিশিং এডিশনে</strong> বাংলাদেশের হয়ে <strong class="text-goldAccent">ব্রোঞ্জ পদক (৩য় স্থান)</strong> অর্জন করেন জসীম আহমেদ দিগন্ত।
+                        </p>
+                    </div>
+
+                    <div class="lg:col-span-3 grid grid-cols-2 lg:grid-cols-1 gap-3">
+                        <div class="p-4 rounded-2xl bg-dark-950/75 border border-goldAccent/25 text-center">
+                            <div class="text-xl sm:text-2xl font-extrabold text-goldAccent">44 Countries</div>
+                            <div class="text-xs text-gray-400">48 Skill Categories</div>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-dark-950/75 border border-cyanAccent/25 text-center">
+                            <div class="text-base sm:text-lg font-bold text-cyanAccent">ICT Publishing</div>
+                            <div class="text-xs text-gray-400">Bronze Medal (3rd)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Photo Gallery Header -->
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+                <div>
+                    <span class="text-goldAccent font-bold tracking-widest uppercase text-xs">Official Championship Moments</span>
+                    <h3 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">France 2023 Photo Gallery</h3>
+                </div>
+                <p class="text-xs sm:text-sm text-gray-400">Click any photo to view full screen</p>
+            </div>
+
+            <!-- 6-Photo Interactive Gallery Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="abilympics-gallery">
+                <!-- Populated dynamically via JS for synchronized Lightbox indexing -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. MY STORY (BILINGUAL TOGGLE + PORTRAIT) ==================== -->
+    <section id="story" class="py-20 bg-dark-950/60 border-y border-gray-800/70">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <!-- Section Header + Language Switcher -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="text-cyanAccent font-bold tracking-widest uppercase text-xs">Resilience • Passion • Triumph</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">
+                        My Journey & Life Story <span class="font-bengali text-goldAccent text-2xl sm:text-3xl">(আমার গল্প)</span>
+                    </h2>
+                    <p class="text-gray-400 mt-2 max-w-2xl text-sm sm:text-base">
+                        From surviving polio at age three to becoming Bangladesh's first physically challenged television video editor and an international medalist in France.
+                    </p>
+                </div>
+
+                <!-- Section Bilingual Toggle Buttons -->
+                <div class="inline-flex p-1.5 rounded-2xl bg-dark-800 border border-gray-700 self-start md:self-auto">
+                    <button type="button" id="btn-lang-en" onclick="setSiteLanguage('en')" class="px-5 py-2.5 rounded-xl text-sm font-bold bg-cyanAccent text-dark-950 transition-all">
+                        English
+                    </button>
+                    <button type="button" id="btn-lang-bn" onclick="setSiteLanguage('bn')" class="px-5 py-2.5 rounded-xl text-sm font-bold text-gray-300 hover:text-white font-bengali transition-all">
+                        বাংলা সংস্করণ
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Left Editorial Narrative (Switches between English & Bengali) -->
+                <div class="lg:col-span-8">
+                    <!-- ENGLISH STORY -->
+                    <div id="story-en" class="glass-card rounded-3xl p-6 sm:p-10 space-y-5 text-gray-300 leading-relaxed text-base">
+                        <p>
+                            <strong class="text-white text-lg">I am Joshim Ahmmed Diganta</strong>, currently working as a Senior Video Editor at <span class="text-cyanAccent font-semibold">Nagorik Television</span> in Dhaka, Bangladesh. Born on June 22, 1996, my life began just like any other child's—until the age of three, when I was affected by polio. After spending nearly two years hospitalized with my mother, I survived with a physical disability, able to walk only by bearing weight on one leg.
+                        </p>
+                        <p>
+                            Early education was a battle against social barriers; many schools refused to admit me because of my disability. Eventually, <strong class="text-white">Dhaka Ahsania Mission</strong> opened its doors to me, where I was the only student with a disability. Walking with my hands resting on the shoulders of my supportive classmates, I discovered my love for painting through the cultural group <em>"Sobuj Patar Arale."</em>
+                        </p>
+                        <p>
+                            During Child Rights Week at the Parliament Building, I met Bipul Bhai from <strong class="text-white">CSID (Centre for Services and Information on Disability)</strong> and joined their <em>Advocacy Group</em>. With CSID's support for my education and artistic materials, I trained in acting, painting, and photography—even writing and directing stage plays for international theatre festivals.
+                        </p>
+                        <p>
+                            My journalism and editorial journey started at <strong class="text-white">"Amader Khobor"</strong>, a nationwide children's newspaper by <em>Ichchey Media</em> (funded by Save the Children Sweden-Denmark). Rising from illustrator to Sub-Editor and finally <strong class="text-cyanAccent">Chief Editor</strong>, I organized training with senior reporters from <em>The Daily Star</em> and later worked with <em>Mukto Khobor</em> on Ekushey TV. Under the mentorship of legendary filmmakers like <strong class="text-white">Tanvir Mokammel, Morshedul Islam, Muhammed Zafar Iqbal, Abdullah Abu Sayeed, and Mustafa Monwar</strong> at the Children's Film Society Bangladesh, I directed pioneering short films highlighting the lives of children with disabilities.
+                        </p>
+                        <p>
+                            Recognizing that heavy camera equipment posed physical challenges, I channeled my creative energy into <strong class="text-cyanAccent">Video Editing</strong> through a Save the Children scholarship at <strong class="text-white">Sublime Media</strong> under RTV's Senior Editor <strong class="text-white">Shahnewaz Sajib</strong>. Over four years at Sublime Media, I edited feature films including <em>Kistimaat</em>, <em>Shedin Brishti Chilo</em>, and <em>Rup Gawal</em>, alongside countless dramas and documentaries.
+                        </p>
+                        <p>
+                            I went on to serve as Executive Presentation & Compilation at <strong class="text-white">Mohona Television</strong> before joining <strong class="text-white">Nagorik Television</strong> in 2018—becoming <span class="text-goldAccent font-semibold">the first physically challenged person employed in a Bangladeshi television channel</span>, with heartfelt encouragement from Nagorik TV's management including Rubana Huq Madam and Department Head Babu Bhai.
+                        </p>
+                        <p>
+                            In 2023, I represented Bangladesh in Metz, France, winning the <strong class="text-goldAccent">Bronze Medal (3rd Place)</strong> at the 10th International Abilympics. Today, after completing advanced Digital Marketing and Web Design & Development training at the Bangladesh Computer Council (BCC), my vision is to build my own <strong class="text-white">Digital Creative Agency</strong> offering video editing, graphic design, digital marketing, and web development—while continuing journalism and filmmaking.
+                        </p>
+                    </div>
+
+                    <!-- BENGALI STORY -->
+                    <div id="story-bn" class="hidden glass-card rounded-3xl p-6 sm:p-10 space-y-5 text-gray-200 leading-relaxed text-lg font-bengali">
+                        <p>
+                            <strong class="text-white text-xl">আমি জসীম আহমেদ দিগন্ত</strong>, বাংলাদেশের রাজধানী ঢাকাতে থাকি। সিনিয়র ভিডিও এডিটর হিসেবে কাজ করছি <span class="text-cyanAccent font-semibold">নাগরিক টেলিভিশনে</span>। আমার জীবনের গল্পটা শুরু থেকে বলছি—আমার জন্ম জুন ২২, ১৯৯৬ সালে। অন্যসব স্বাভাবিক শিশুদের মতো আমার জন্মটাও ছিল স্বাভাবিক। আমার বয়স যখন তিন বছর তখন আমি পোলিওতে আক্রান্ত হই এবং শারীরিক প্রতিবন্ধী হয়ে যাই। প্রায় দু'বছর চিকিৎসাধীন অবস্থায় আমার মা সহ আমি ভর্তি ছিলাম হাসপাতালে। এখন আমি শুধু এক পায়ের ওপর ভর করে হাঁটতে পারি।
+                        </p>
+                        <p>
+                            প্রতিবন্ধী বলে আমাকে সে সময় কোনো স্কুল বা মাদ্রাসায় ভর্তি নিচ্ছিল না। আমার পরিবারের অনেক চেষ্টার পর ৬ বছর বয়সে একটি মাদ্রাসায় ভর্তি হই, কিন্তু মারের ভয়ে পালিয়ে আসতাম। এরপর একটি এনজিও স্কুল <strong class="text-white">“ঢাকা আহ্ছানিয়া মিশন”</strong> ভর্তি নেয় আমাকে, ওই স্কুলে শুধু একমাত্র প্রতিবন্ধী আমিই ছিলাম। বন্ধুদের ঘাড়ে হাত দিয়ে হাঁটতাম। স্কুলের বড় ভাইয়া ও আপুদের সাংস্কৃতিক সংগঠন <em>“সবুজ পাতার আড়ালে”</em> থেকে ছবি আঁকা শিখি এবং শিশু অধিকার নিয়ে কাজ শুরু করি।
+                        </p>
+                        <p>
+                            “শিশু অধিকার সপ্তাহ” উপলক্ষে সংসদ ভবনে আমার সাক্ষাৎ হয় <strong class="text-white">সিএসআইডি (CSID)</strong>-এর বিপুল ভাইয়ার সাথে এবং আমি তাদের <em>“অ্যাডভোকেসি গ্রুপ”</em>-এ যুক্ত হই। সিএসআইডি থেকে আমার পড়ালেখা ও ছবি আঁকার সব খরচ দেওয়া হতো। সেখানে অভিনয়, ছবি আঁকা ও ফটোগ্রাফির প্রশিক্ষণ নিই; এমনকি আন্তর্জাতিক নাট্য উৎসবে আমার লেখা ও নির্দেশনায় মঞ্চ নাটক প্রদর্শিত হয়েছে।
+                        </p>
+                        <p>
+                            সেভ দ্য চিলড্রেন (সুইডেন-ডেনমার্ক)-এর অধীনে শিশুদের সংগঠন <strong class="text-white">“ইচ্ছে মিডিয়া”</strong>-তে মাসিক পত্রিকা <em>“আমাদের খবর”</em>-এ প্রথমে ছবি আঁকা, পরে সহ-সম্পাদক এবং পরবর্তীতে দুই বছর <strong class="text-cyanAccent">সম্পাদক</strong> হিসেবে দায়িত্ব পালন করি। ২০০৮ সালে একুশে টেলিভিশনের <em>‘মুক্ত খবর’</em>-এ কাজ করি। এরপর বাংলাদেশ চিলড্রেনস ফিল্ম সোসাইটিতে <strong class="text-white">তানভীর মোকাম্মেল স্যার, মোরশেদুল ইসলাম স্যার, জাফর ইকবাল স্যার, আবদুল্লাহ আবু সায়ীদ স্যার ও মুস্তাফা মনোয়ার স্যারের</strong> কাছে চলচ্চিত্র নির্মাণের প্রশিক্ষণ নিয়ে প্রতিবন্ধী শিশুদের জীবন নিয়ে স্বল্পদৈর্ঘ্য চলচ্চিত্র নির্মাণ করি, যা ব্যাপক প্রশংসিত হয়।
+                        </p>
+                        <p>
+                            শারীরিক প্রতিবন্ধকতার কারণে ভারী ক্যামেরা চালানো কঠিন হওয়ায় আমি <strong class="text-cyanAccent">ভিডিও এডিটিং</strong> প্রশিক্ষণ বেছে নিই। সেভ দ্য চিলড্রেনের বৃত্তিতে স্বনামধন্য মিডিয়া হাউস <strong class="text-white">“সাবলাইম মিডিয়া”</strong>-তে আরটিভির সিনিয়র ভিডিও এডিটর <strong class="text-white">শাহনেওয়াজ সজীব</strong> ভাইয়ার কাছে প্রশিক্ষণ নিয়ে প্রায় চার বছর সেখানে কাজ করি। এ সময় আশিকুর রহমানের <em>‘কিস্তিমাত’</em>, শাহীন সুমনের <em>‘সেদিন বৃষ্টি ছিল’</em> ও হাবিবুর রহমানের <em>‘রূপ গাওয়াল’</em> চলচ্চিত্রে কাজ করি।
+                        </p>
+                        <p>
+                            এরপর <strong class="text-white">“মোহনা টেলিভিশন লিঃ”</strong>-এ ব্রডকাস্ট বিভাগে কাজ করি এবং ২০১৮ সাল থেকে <strong class="text-white">“নাগরিক টেলিভিশন”</strong>-এ সিনিয়র ভিডিও এডিটর হিসেবে কর্মরত আছি। <span class="text-goldAccent font-semibold">বাংলাদেশের টেলিভিশন চ্যানেলে আমিই প্রথম প্রতিবন্ধী ব্যক্তি যে টেলিভিশন চ্যানেলে চাকরি করছি।</span> নাগরিক পরিবারের মালিকপক্ষ রুবানা হক ম্যাডাম ও ডিপার্টমেন্ট হেড বাবু ভাই সহ সবার আন্তরিকতায় আমি কৃতজ্ঞ।
+                        </p>
+                        <p>
+                            ২০২৩ সালে সিএসআইডি'র মাধ্যমে ফ্রান্সের মেটজ সিটিতে আয়োজিত <strong class="text-goldAccent">“১০ম আন্তর্জাতিক অ্যাবিলিম্পিক্স ফ্রান্স ২০২৩”</strong>-এ ৪৪টি দেশের প্রতিযোগীদের মাঝে আইসিটি ক্যাটাগরির পাবলিশিং এডিশনে বাংলাদেশের হয়ে <strong class="text-goldAccent">ব্রোঞ্জ পদক (৩য় স্থান)</strong> অর্জন করি। দেশে ফিরে বাংলাদেশ কম্পিউটার কাউন্সিল (BCC) থেকে ডিজিটাল মার্কেটিং ও ওয়েবসাইট ডিজাইন অ্যান্ড ডেভেলপমেন্ট প্রশিক্ষণ নিয়েছি। ভবিষ্যতে আমি নিজে একটি <strong class="text-white">ডিজিটাল ফার্ম</strong> গড়ে তুলবো—যেখানে ভিডিও এডিটিং, গ্রাফিক্স ডিজাইন, ডিজিটাল মার্কেটিং ও ওয়েব ডেভেলপমেন্টের কাজ করবো; পাশাপাশি সাংবাদিকতা ও স্বল্পদৈর্ঘ্য চলচ্চিত্র নির্মাণ চালিয়ে যাবো।
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Column: Portrait Card + Key Life Milestones -->
+                <div class="lg:col-span-4 space-y-4">
+                    <!-- Portrait Card -->
+                    <div class="glass-card rounded-3xl p-5 text-center">
+                        <div class="w-32 h-36 mx-auto rounded-2xl overflow-hidden border-2 border-cyanAccent/60 shadow-lg bg-dark-900 mb-4">
+                            <img 
+                                src="joshim-portrait.jpg" 
+                                alt="Joshim Ahmmed Diganta Official Portrait" 
+                                class="w-full h-full object-cover object-top"
+                                onerror="this.onerror=null; this.src='https://placehold.co/300x340/12151f/00d2ff?text=Joshim+Diganta';"
+                            >
+                        </div>
+                        <h3 class="text-white font-bold text-lg">Joshim Ahmmed Diganta</h3>
+                        <p class="text-cyanAccent text-xs font-semibold mt-0.5">Born: June 22, 1996 • Dhaka, Bangladesh</p>
+                        <p class="text-gray-400 text-xs mt-2">
+                            First Physically Challenged Broadcast Video Editor in Bangladeshi Television
+                        </p>
+                    </div>
+
+                    <div class="glass-card rounded-2xl p-5 border-l-4 border-l-cyanAccent">
+                        <span class="text-xs font-bold text-cyanAccent uppercase">1996 – 1999</span>
+                        <h4 class="text-white font-bold text-base mt-1">Overcoming Polio</h4>
+                        <p class="text-gray-400 text-xs sm:text-sm mt-1">Survived polio at age 3 after two years of hospitalization, turning physical adversity into unbreakable willpower.</p>
+                    </div>
+                    <div class="glass-card rounded-2xl p-5 border-l-4 border-l-blue-500">
+                        <span class="text-xs font-bold text-blue-400 uppercase">2005 – 2010</span>
+                        <h4 class="text-white font-bold text-base mt-1">Child Journalist & Chief Editor</h4>
+                        <p class="text-gray-400 text-xs sm:text-sm mt-1">Led "Amader Khobor" at Ichchey Media (Save the Children) and trained in cinema under Bangladesh's foremost filmmakers.</p>
+                    </div>
+                    <div class="glass-card rounded-2xl p-5 border-l-4 border-l-goldAccent">
+                        <span class="text-xs font-bold text-goldAccent uppercase">2023 – Future Vision</span>
+                        <h4 class="text-white font-bold text-base mt-1">France Medalist & Digital Firm</h4>
+                        <p class="text-gray-400 text-xs sm:text-sm mt-1">Won Bronze in France 2023 and building a full-service creative & digital agency after BCC Web & Marketing certification.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. INTERACTIVE FILMOGRAPHY & SELECTED WORKS ==================== -->
+    <section id="work" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="text-center max-w-3xl mx-auto mb-10">
+                <span class="text-cyanAccent font-bold tracking-widest uppercase text-xs">Portfolio & Credits</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Filmography & Selected Works</h2>
+                <p class="text-gray-400 mt-3 text-sm sm:text-base">
+                    Browse Joshim Ahmmed Diganta's credited work across Feature Cinema, TV Drama Serials, Telefilms, TVCs, Documentaries, Short Films, and Broadcast Sports.
+                </p>
+            </div>
+
+            <!-- Category Filter Tabs -->
+            <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 mb-12" id="filter-buttons">
+                <button data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-cyanAccent text-dark-950 shadow-md shadow-cyanAccent/20 transition-all">
+                    All Works
+                </button>
+                <button data-filter="cinema" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-dark-800 text-gray-300 border border-gray-700 hover:border-cyanAccent/50 transition-all">
+                    Cinema
+                </button>
+                <button data-filter="drama" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-dark-800 text-gray-300 border border-gray-700 hover:border-cyanAccent/50 transition-all">
+                    TV Drama (Serial & Single)
+                </button>
+                <button data-filter="telefilm" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-dark-800 text-gray-300 border border-gray-700 hover:border-cyanAccent/50 transition-all">
+                    Telefilms
+                </button>
+                <button data-filter="tvc" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-dark-800 text-gray-300 border border-gray-700 hover:border-cyanAccent/50 transition-all">
+                    TVC (Online/Offline)
+                </button>
+                <button data-filter="documentary" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-dark-800 text-gray-300 border border-gray-700 hover:border-cyanAccent/50 transition-all">
+                    Documentaries
+                </button>
+                <button data-filter="shortfilm" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-dark-800 text-gray-300 border border-gray-700 hover:border-cyanAccent/50 transition-all">
+                    Short Films
+                </button>
+                <button data-filter="tvprogram" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-dark-800 text-gray-300 border border-gray-700 hover:border-cyanAccent/50 transition-all">
+                    TV Programs & Sports
+                </button>
+            </div>
+
+            <!-- Dynamic Works Grid -->
+            <div id="works-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Rendered via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. EXPERIENCE TIMELINE & SKILLS ==================== -->
+    <section id="experience" class="py-20 bg-dark-950/60 border-y border-gray-800/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-cyanAccent font-bold tracking-widest uppercase text-xs">Career & Expertise</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Experience Timeline & Skills</h2>
+                <p class="text-gray-400 mt-3 text-sm sm:text-base">
+                    15+ years of television broadcasting, film post-production, multimedia journalism, and digital development.
+                </p>
+            </div>
+
+            <!-- Vertical Career Timeline -->
+            <div class="max-w-5xl mx-auto relative border-l-2 border-gray-800 ml-3 sm:ml-6 space-y-8 mb-20">
+                
+                <!-- 1. Nagorik TV -->
+                <div class="relative pl-8 sm:pl-12">
+                    <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-cyanAccent ring-4 ring-cyanAccent/20"></span>
+                    <div class="glass-card rounded-2xl p-6 sm:p-7">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <div>
+                                <span class="px-3 py-1 rounded-full bg-cyanAccent/15 text-cyanAccent text-xs font-bold">April 2018 – Present</span>
+                                <h3 class="text-xl font-bold text-white mt-2">Senior Video Editor (Program Department)</h3>
+                                <p class="text-cyanAccent font-semibold text-sm">Nagorik Television</p>
+                            </div>
+                        </div>
+                        <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 text-sm text-gray-300 mt-3">
+                            <li>• Compile Bangla Cinema, Serial Dramas, Single Dramas & Digital Content.</li>
+                            <li>• Edit Highlights, Pre-Shows & Post-Shows for <strong>ICC T20 World Cup 2024</strong> & <strong>ICC Champions Trophy</strong>, plus Bangladesh Test, ODI & T20 Series.</li>
+                            <li>• Create Title Animations, News Flash, OOV, SOT, PKG & Multimedia Journalism stories.</li>
+                            <li>• Coordinate with News Reporters and Program Producers on high-profile live & recorded shows.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 2. Mohona TV -->
+                <div class="relative pl-8 sm:pl-12">
+                    <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-blue-500 ring-4 ring-blue-500/20"></span>
+                    <div class="glass-card rounded-2xl p-6 sm:p-7">
+                        <span class="px-3 py-1 rounded-full bg-blue-500/15 text-blue-400 text-xs font-bold">2014 – April 2018</span>
+                        <h3 class="text-xl font-bold text-white mt-2">Executive Presentation & Compilation (Deputy In-charge)</h3>
+                        <p class="text-blue-400 font-semibold text-sm">Mohona Television Ltd.</p>
+                        <p class="text-gray-300 text-sm leading-relaxed mt-2">
+                            Served as Deputy In-charge of the Compile Department, working closely with MCR and Marketing. Managed Daily Fix Point Charts (FPC), Run Orders, TVC slotting sheets, and compiled Bangla Cinema, Dramas, Programs, and News Flashes.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 3. Tiger Media & Alif TV -->
+                <div class="relative pl-8 sm:pl-12">
+                    <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-purple-500 ring-4 ring-purple-500/20"></span>
+                    <div class="glass-card rounded-2xl p-6 sm:p-7">
+                        <span class="px-3 py-1 rounded-full bg-purple-500/15 text-purple-400 text-xs font-bold">2013 – 2018</span>
+                        <h3 class="text-xl font-bold text-white mt-2">Film & Online Video Editor</h3>
+                        <p class="text-purple-400 font-semibold text-sm">Tiger Media (2015–2018) • Alif TV Online (2013–2014)</p>
+                        <p class="text-gray-300 text-sm leading-relaxed mt-2">
+                            Edited feature films including <em>"Kistimaat"</em> (Dir: Ashiqur Rahman) and <em>"Shedin Brishti Chilo"</em> (Dir: Shahin Sumon), documentaries, musical shows, cooking/Islamic programs, and news bulletins.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 4. Sublime Media -->
+                <div class="relative pl-8 sm:pl-12">
+                    <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-emerald-400 ring-4 ring-emerald-400/20"></span>
+                    <div class="glass-card rounded-2xl p-6 sm:p-7">
+                        <span class="px-3 py-1 rounded-full bg-emerald-400/15 text-emerald-400 text-xs font-bold">November 2009 – September 2013</span>
+                        <h3 class="text-xl font-bold text-white mt-2">Video Editor</h3>
+                        <p class="text-emerald-400 font-semibold text-sm">Sublime Media</p>
+                        <p class="text-gray-300 text-sm leading-relaxed mt-2">
+                            Edited and subtitled Bangla feature film <em>"Rup Gawal"</em> (Dir: Habibur Rahman Habib), alongside numerous serial dramas, single dramas, TV commercials (TVCs), music videos, and documentaries.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 5. Ichchey Media / Save the Children -->
+                <div class="relative pl-8 sm:pl-12">
+                    <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-goldAccent ring-4 ring-goldAccent/20"></span>
+                    <div class="glass-card rounded-2xl p-6 sm:p-7">
+                        <span class="px-3 py-1 rounded-full bg-goldAccent/15 text-goldAccent text-xs font-bold">2005 – 2010</span>
+                        <h3 class="text-xl font-bold text-white mt-2">Chief Editor & News Reporter / News Adviser</h3>
+                        <p class="text-goldAccent font-semibold text-sm">Amader Khobor (Ichchey Media / Save the Children) & Mukto Khobor (Ekushey TV)</p>
+                        <p class="text-gray-300 text-sm leading-relaxed mt-2">
+                            Directed nationwide child journalism operations, editorial layout, and reporting at <em>Amader Khobor</em>, and served as News Adviser for <em>Mukto Khobor</em> at Ekushey Television in 2009.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Software Mastery & Certifications Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Left: Software Progress Badges -->
+                <div class="lg:col-span-6 glass-card rounded-3xl p-6 sm:p-8 space-y-5">
+                    <h3 class="text-xl font-bold text-white border-b border-gray-800 pb-3">Software & Technical Mastery</h3>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1.5">
+                                <span class="text-white">Final Cut Pro X & Final Cut Pro 7</span>
+                                <span class="text-cyanAccent">98%</span>
+                            </div>
+                            <div class="w-full h-2.5 bg-dark-950 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-cyanAccent to-blue-500 rounded-full" style="width: 98%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1.5">
+                                <span class="text-white">Adobe Premiere Pro</span>
+                                <span class="text-cyanAccent">96%</span>
+                            </div>
+                            <div class="w-full h-2.5 bg-dark-950 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-cyanAccent to-blue-500 rounded-full" style="width: 96%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1.5">
+                                <span class="text-white">Adobe Photoshop & Adobe Illustrator</span>
+                                <span class="text-cyanAccent">92%</span>
+                            </div>
+                            <div class="w-full h-2.5 bg-dark-950 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-cyanAccent to-blue-500 rounded-full" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1.5">
+                                <span class="text-white">Adobe Audition (Sound Design & Edit)</span>
+                                <span class="text-cyanAccent">88%</span>
+                            </div>
+                            <div class="w-full h-2.5 bg-dark-950 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-cyanAccent to-blue-500 rounded-full" style="width: 88%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1.5">
+                                <span class="text-white">HTML, CSS, Bootstrap, PHP & SQL</span>
+                                <span class="text-goldAccent">85%</span>
+                            </div>
+                            <div class="w-full h-2.5 bg-dark-950 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-goldAccent to-amber-600 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm font-semibold mb-1.5">
+                                <span class="text-white">Facebook & YouTube Marketing & SEO</span>
+                                <span class="text-emerald-400">90%</span>
+                            </div>
+                            <div class="w-full h-2.5 bg-dark-950 rounded-full overflow-hidden">
+                                <div class="h-full bg-gradient-to-r from-emerald-400 to-teal-500 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-gray-800 flex flex-wrap gap-2">
+                        <span class="px-3 py-1 rounded-lg bg-dark-950 border border-gray-800 text-xs text-gray-200">Short Film Direction</span>
+                        <span class="px-3 py-1 rounded-lg bg-dark-950 border border-gray-800 text-xs text-gray-200">Title Animation</span>
+                        <span class="px-3 py-1 rounded-lg bg-dark-950 border border-gray-800 text-xs text-gray-200">Multimedia Journalism</span>
+                        <span class="px-3 py-1 rounded-lg bg-dark-950 border border-gray-800 text-xs text-gray-200">MCR & Compilation</span>
+                        <span class="px-3 py-1 rounded-lg bg-dark-950 border border-gray-800 text-xs text-gray-200">Bijoy Bayanno & Unicode</span>
+                    </div>
+                </div>
+
+                <!-- Right: Certifications & Education -->
+                <div class="lg:col-span-6 glass-card rounded-3xl p-6 sm:p-8 space-y-4">
+                    <h3 class="text-xl font-bold text-white border-b border-gray-800 pb-3">Certifications & Professional Training</h3>
+                    
+                    <div class="space-y-3 text-sm">
+                        <div class="p-3.5 rounded-2xl bg-dark-950/80 border border-gray-800">
+                            <div class="flex justify-between gap-2">
+                                <h4 class="font-bold text-white">Website Design & Development (HTML, CSS, PHP, Bootstrap, SQL)</h4>
+                                <span class="text-xs font-bold text-cyanAccent shrink-0">2024</span>
+                            </div>
+                            <p class="text-gray-400 text-xs mt-1">Bangladesh Computer Council (BCC)</p>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-dark-950/80 border border-gray-800">
+                            <div class="flex justify-between gap-2">
+                                <h4 class="font-bold text-white">Digital Marketing (Facebook, YouTube, SEO)</h4>
+                                <span class="text-xs font-bold text-cyanAccent shrink-0">2023</span>
+                            </div>
+                            <p class="text-gray-400 text-xs mt-1">Bangladesh Computer Council (BCC)</p>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-dark-950/80 border border-gray-800">
+                            <div class="flex justify-between gap-2">
+                                <h4 class="font-bold text-white">Video Editing Course</h4>
+                                <span class="text-xs font-bold text-emerald-400 shrink-0">2009</span>
+                            </div>
+                            <p class="text-gray-400 text-xs mt-1">Sublime Media • Trainer: Shahnewaz Sajib (Chief Editor, RTV)</p>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-dark-950/80 border border-gray-800">
+                            <div class="flex justify-between gap-2">
+                                <h4 class="font-bold text-white">Short Film Making Course</h4>
+                                <span class="text-xs font-bold text-goldAccent shrink-0">2006 – 2008</span>
+                            </div>
+                            <p class="text-gray-400 text-xs mt-1">Children's Film Society Bangladesh • Tanvir Mokammel, Morshedul Islam, Muhammed Zafar Iqbal, Abdullah Abu Sayeed & Mustafa Monwar</p>
+                        </div>
+                        <div class="p-3.5 rounded-2xl bg-dark-950/80 border border-gray-800">
+                            <div class="flex justify-between gap-2">
+                                <h4 class="font-bold text-white">Journalism Course</h4>
+                                <span class="text-xs font-bold text-blue-400 shrink-0">2007 – 2008</span>
+                            </div>
+                            <p class="text-gray-400 text-xs mt-1">Ichchey Media • Trainer: Senior Reporter, The Daily Star</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. CONTACT & VERIFIED SOCIAL SECTION ==================== -->
+    <section id="contact" class="py-20 bg-dark-900 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 reveal">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-cyanAccent font-bold tracking-widest uppercase text-xs">Let's Collaborate</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Get In Touch</h2>
+                <p class="text-gray-400 mt-3 text-sm sm:text-base">
+                    Connect directly for film & drama editing, broadcast production, documentary direction, digital marketing, or web development projects.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Left Contact Info & Direct Social Cards -->
+                <div class="lg:col-span-5 space-y-5">
+                    <div class="glass-card rounded-3xl p-6 sm:p-8 space-y-5">
+                        
+
+                        <div>
+                            <h3 class="text-white font-bold text-sm uppercase tracking-wider text-gray-400">Phone & WhatsApp</h3>
+                            <div class="mt-1 space-y-1 text-sm">
+                                <a href="tel:+8801924554283" class="text-cyanAccent hover:underline block font-semibold">+88 01924554283</a>
+                              
+                            </div>
+                        </div>
+
+                        <div>
+                            <h3 class="text-white font-bold text-sm uppercase tracking-wider text-gray-400">Official Email</h3>
+                            <div class="flex items-center gap-2 mt-1">
+                                <a href="mailto:joshim.a.diganta@gmail.com" class="text-gray-200 hover:text-cyanAccent text-sm truncate font-medium">
+                                    joshim.a.diganta@gmail.com
+                                </a>
+                                <button type="button" onclick="copyEmail()" title="Copy Email" class="px-2.5 py-1 rounded-lg bg-dark-950 border border-gray-700 text-xs text-gray-300 hover:text-cyanAccent hover:border-cyanAccent transition-colors shrink-0">
+                                    Copy
+                                </button>
+                            </div>
+                            <span id="copy-feedback" class="text-xs text-emerald-400 hidden mt-1 block">Email copied to clipboard!</span>
+                        </div>
+
+                        <!-- Direct Clickable Social Profile Cards -->
+                        <div class="pt-4 border-t border-gray-800 space-y-2.5">
+                            <p class="text-xs font-bold uppercase tracking-wider text-gray-400">Official Social Profiles</p>
+                            
+                            <a href="https://www.facebook.com/joshim.a.diganta/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-dark-950 border border-gray-800 hover:border-blue-500/60 group transition-all">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-9 h-9 rounded-lg bg-blue-500/15 text-blue-400 flex items-center justify-center">
+                                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+                                    </span>
+                                    <div>
+                                        <span class="block text-sm font-bold text-white group-hover:text-blue-400">Facebook</span>
+                                        <span class="block text-[11px] text-gray-400">@joshim.a.diganta</span>
+                                    </div>
+                                </div>
+                                <span class="text-xs text-gray-500 group-hover:text-blue-400">Visit →</span>
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/joshim-ahmmed-diganta-042aa6223/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-dark-950 border border-gray-800 hover:border-cyanAccent/60 group transition-all">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-9 h-9 rounded-lg bg-cyanAccent/15 text-cyanAccent flex items-center justify-center">
+                                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                                    </span>
+                                    <div>
+                                        <span class="block text-sm font-bold text-white group-hover:text-cyanAccent">LinkedIn</span>
+                                        <span class="block text-[11px] text-gray-400">Joshim Ahmmed Diganta</span>
+                                    </div>
+                                </div>
+                                <span class="text-xs text-gray-500 group-hover:text-cyanAccent">Connect →</span>
+                            </a>
+
+                            <a href="https://www.youtube.com/@joshimahmmed" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-dark-950 border border-gray-800 hover:border-red-500/60 group transition-all">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-9 h-9 rounded-lg bg-red-500/15 text-red-500 flex items-center justify-center">
+                                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                                    </span>
+                                    <div>
+                                        <span class="block text-sm font-bold text-white group-hover:text-red-400">YouTube Channel</span>
+                                        <span class="block text-[11px] text-gray-400">@joshimahmmed</span>
+                                    </div>
+                                </div>
+                                <span class="text-xs text-gray-500 group-hover:text-red-400">Watch →</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Interactive Contact Form -->
+                <div class="lg:col-span-7">
+                    <form id="contact-form" class="glass-card rounded-3xl p-6 sm:p-8 space-y-5">
+                        <h3 class="text-xl font-bold text-white">Send a Project Inquiry or Message</h3>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="sender-name" class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Your Name *</label>
+                                <input type="text" id="sender-name" required placeholder="Enter your full name" class="w-full px-4 py-3 rounded-xl bg-dark-950 border border-gray-700 text-white text-sm focus:outline-none focus:border-cyanAccent transition-colors">
+                            </div>
+                            <div>
+                                <label for="sender-email" class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Email Address *</label>
+                                <input type="email" id="sender-email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl bg-dark-950 border border-gray-700 text-white text-sm focus:outline-none focus:border-cyanAccent transition-colors">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="project-type" class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Service / Inquiry Type</label>
+                            <select id="project-type" class="w-full px-4 py-3 rounded-xl bg-dark-950 border border-gray-700 text-white text-sm focus:outline-none focus:border-cyanAccent transition-colors">
+                                <option value="Video Editing (Cinema / Drama / TVC)">Video Editing (Cinema / Drama / TVC)</option>
+                                <option value="Documentary / Short Film Production">Documentary / Short Film Production</option>
+                                <option value="Title Animation & Graphics Design">Title Animation & Graphics Design</option>
+                                <option value="Web Design & Development">Web Design & Development</option>
+                                <option value="Digital Marketing & YouTube SEO">Digital Marketing & YouTube SEO</option>
+                                <option value="General / Media Collaboration">General / Media Collaboration</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="sender-message" class="block text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Message *</label>
+                            <textarea id="sender-message" rows="4" required placeholder="Tell me about your project, timeline, or collaboration idea..." class="w-full px-4 py-3 rounded-xl bg-dark-950 border border-gray-700 text-white text-sm focus:outline-none focus:border-cyanAccent transition-colors"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-gradient-to-r from-cyanAccent to-blue-500 text-dark-950 font-bold text-sm sm:text-base shadow-lg shadow-cyanAccent/20 hover:shadow-cyanAccent/40 transition-all">
+                            Send Message
+                        </button>
+
+                        <!-- Custom Message Box (No alert()) -->
+                        <div id="form-status" class="hidden p-4 rounded-xl bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 text-sm">
+                            <span id="form-status-text" class="font-semibold">Thank you! Preparing your message for Joshim Ahmmed Diganta.</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="py-8 bg-dark-950 border-t border-gray-900 text-xs sm:text-sm text-gray-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2">
+                <span class="font-extrabold text-white">JA<span class="text-cyanAccent">D</span></span>
+                <span>•</span>
+                <span>&copy; <span id="year"></span> Joshim Ahmmed Diganta. All Rights Reserved.</span>
+            </div>
+            <div class="flex items-center gap-5">
+                <a href="https://www.facebook.com/joshim.a.diganta/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-400 transition-colors">Facebook</a>
+                <a href="https://www.linkedin.com/in/joshim-ahmmed-diganta-042aa6223/" target="_blank" rel="noopener noreferrer" class="hover:text-cyanAccent transition-colors">LinkedIn</a>
+                <a href="https://www.youtube.com/@joshimahmmed" target="_blank" rel="noopener noreferrer" class="hover:text-red-400 transition-colors">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== FULL-SCREEN LIGHTBOX MODAL ==================== -->
+    <div id="lightbox-modal" class="fixed inset-0 z-[100] hidden bg-dark-950/95 backdrop-blur-xl flex items-center justify-center p-4 sm:p-8" onclick="closeLightbox(event)">
+        <div class="relative max-w-5xl w-full bg-dark-900 border border-gray-700/80 rounded-3xl overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+            <!-- Top Modal Bar -->
+            <div class="flex items-center justify-between px-5 py-3.5 bg-dark-800 border-b border-gray-800">
+                <span id="lightbox-counter" class="text-xs font-bold uppercase tracking-widest text-goldAccent">Photo 1 of 6</span>
+                <button type="button" onclick="closeLightbox()" aria-label="Close Lightbox" class="px-3 py-1 rounded-lg bg-dark-950 border border-gray-700 text-gray-300 hover:text-white text-xs font-bold">
+                    ✕ Close
+                </button>
+            </div>
+
+            <!-- Image Container -->
+            <div class="relative bg-black flex items-center justify-center max-h-[72vh] overflow-hidden">
+                <img id="lightbox-img" src="" alt="" class="max-h-[72vh] w-auto object-contain">
+                
+                <!-- Prev / Next Buttons -->
+                <button type="button" onclick="navigateLightbox(-1)" aria-label="Previous Photo" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-dark-900/85 border border-gray-700 text-white hover:border-cyanAccent hover:text-cyanAccent flex items-center justify-center font-bold">
+                    ‹
+                </button>
+                <button type="button" onclick="navigateLightbox(1)" aria-label="Next Photo" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-dark-900/85 border border-gray-700 text-white hover:border-cyanAccent hover:text-cyanAccent flex items-center justify-center font-bold">
+                    ›
+                </button>
+            </div>
+
+            <!-- Caption Footer -->
+            <div class="p-5 bg-dark-800 border-t border-gray-800">
+                <h4 id="lightbox-title" class="text-white font-bold text-base sm:text-lg"></h4>
+                <p id="lightbox-caption" class="text-gray-300 text-xs sm:text-sm mt-1"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        // Set current year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuOpenIcon = document.getElementById('menu-open-icon');
+        const menuCloseIcon = document.getElementById('menu-close-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            menuOpenIcon.classList.toggle('hidden');
+            menuCloseIcon.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuOpenIcon.classList.remove('hidden');
+                menuCloseIcon.classList.add('hidden');
+            });
+        });
+
+        // Global Bilingual Toggle (Updates Navbar, Hero, Abilympics & Story sections)
+        function setSiteLanguage(lang) {
+            const isBn = lang === 'bn';
+
+            document.querySelectorAll('.lang-en').forEach(el => el.classList.toggle('hidden', isBn));
+            document.querySelectorAll('.lang-bn').forEach(el => el.classList.toggle('hidden', !isBn));
+
+            const storyEn = document.getElementById('story-en');
+            const storyBn = document.getElementById('story-bn');
+            storyEn.classList.toggle('hidden', isBn);
+            storyBn.classList.toggle('hidden', !isBn);
+
+            // Sync both top-nav and story-section toggle buttons
+            const activeEnClass = 'px-3 py-1.5 rounded-lg text-xs font-bold bg-cyanAccent text-dark-950 transition-all';
+            const inactiveEnClass = 'px-3 py-1.5 rounded-lg text-xs font-bold text-gray-300 hover:text-white transition-all';
+            const activeBnClass = 'px-3 py-1.5 rounded-lg text-xs font-bold bg-goldAccent text-dark-950 font-bengali transition-all';
+            const inactiveBnClass = 'px-3 py-1.5 rounded-lg text-xs font-bold text-gray-300 hover:text-white font-bengali transition-all';
+
+            document.getElementById('nav-lang-en').className = isBn ? inactiveEnClass : activeEnClass;
+            document.getElementById('nav-lang-bn').className = isBn ? activeBnClass : inactiveBnClass;
+
+            document.getElementById('btn-lang-en').className = isBn
+                ? 'px-5 py-2.5 rounded-xl text-sm font-bold text-gray-300 hover:text-white transition-all'
+                : 'px-5 py-2.5 rounded-xl text-sm font-bold bg-cyanAccent text-dark-950 transition-all';
+            document.getElementById('btn-lang-bn').className = isBn
+                ? 'px-5 py-2.5 rounded-xl text-sm font-bold bg-goldAccent text-dark-950 font-bengali transition-all'
+                : 'px-5 py-2.5 rounded-xl text-sm font-bold text-gray-300 hover:text-white font-bengali transition-all';
+        }
+
+        // 10th International Abilympics France 2023 Gallery Data
+        const galleryPhotos = [
+            {
+                src: "IMG_6445.jpg",
+                badge: "Victory Stage",
+                title: "Draped in the Flag of Bangladesh",
+                caption: "Proudly draped in the Red & Green flag of Bangladesh on the global stage in Metz, France.",
+                fallback: "https://placehold.co/800x600/12151f/f59e0b?text=IMG_6445+%E2%80%A2+Bangladesh+Flag+on+Stage"
+            },
+            {
+                src: "ABILYMPICS-SAMEDI-PHOTOCALL-156.jpg",
+                badge: "Bronze Medalist",
+                title: "Celebrating the Bronze Medal",
+                caption: "Holding the Bronze Medal at the official 10th International Abilympics France 2023 photocall.",
+                fallback: "https://placehold.co/800x600/12151f/f59e0b?text=Photocall+156+%E2%80%A2+Holding+Bronze+Medal"
+            },
+            {
+                src: "ABILYMPICS-SAMEDI-PHOTOCALL-155.jpg",
+                badge: "Unlimited Talent",
+                title: "Official Abilympics Photocall Portrait",
+                caption: "Official photocall portrait wearing the Bronze Medal under 'Unlimited Talent!' banner.",
+                fallback: "https://placehold.co/800x600/12151f/00d2ff?text=Photocall+155+%E2%80%A2+Unlimited+Talent"
+            },
+            {
+                src: "337302098_1289153545143252_7072873967184126909_n.jpg",
+                badge: "Award Ceremony",
+                title: "International Podium Ceremony",
+                caption: "On stage during the medal ceremony alongside winners from South Korea and Chinese Taipei.",
+                fallback: "https://placehold.co/800x600/12151f/00d2ff?text=Medal+Ceremony+%E2%80%A2+Bangladesh+Podium"
+            },
+            {
+                src: "IMG_4009.jpg",
+                badge: "ICT Publishing",
+                title: "Live Competition in Action",
+                caption: "In action competing on iMac in the ICT Publishing Edition category during the championship.",
+                fallback: "https://placehold.co/800x600/12151f/00d2ff?text=IMG_4009+%E2%80%A2+ICT+Competition+in+Action"
+            },
+            {
+                src: "438833085_7910631212280655_1474752047879052017_n.jpg",
+                badge: "Paris, France",
+                title: "Eiffel Tower Milestone",
+                caption: "Celebrating the France journey at the Eiffel Tower, Paris.",
+                fallback: "https://placehold.co/800x600/12151f/f59e0b?text=Paris+France+%E2%80%A2+Eiffel+Tower"
+            }
+        ];
+
+        const galleryContainer = document.getElementById('abilympics-gallery');
+        galleryPhotos.forEach((photo, idx) => {
+            const card = document.createElement('div');
+            card.className = 'glass-card rounded-2xl overflow-hidden group cursor-pointer flex flex-col';
+            card.onclick = () => openLightbox(idx);
+            card.innerHTML = `
+                <div class="relative aspect-[4/3] overflow-hidden bg-dark-950">
+                    <img src="${photo.src}" alt="${photo.title}" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" onerror="this.onerror=null; this.src='${photo.fallback}';">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark-950/90 via-transparent to-transparent opacity-80"></div>
+                    <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-dark-950/85 border border-goldAccent/40 text-amber-300 text-[11px] font-bold">
+                        ${photo.badge}
+                    </span>
+                    <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-lg bg-dark-950/80 text-white text-[11px] font-semibold opacity-0 group-hover:opacity-100 transition-opacity">
+                        Expand ⤢
+                    </span>
+                </div>
+                <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-white font-bold text-base group-hover:text-goldAccent transition-colors">${photo.title}</h4>
+                        <p class="text-gray-400 text-xs sm:text-sm mt-1.5 leading-relaxed">${photo.caption}</p>
+                    </div>
+                </div>
+            `;
+            galleryContainer.appendChild(card);
+        });
+
+        // Lightbox Modal Controls
+        let currentPhotoIndex = 0;
+        const lightboxModal = document.getElementById('lightbox-modal');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxTitle = document.getElementById('lightbox-title');
+        const lightboxCaption = document.getElementById('lightbox-caption');
+        const lightboxCounter = document.getElementById('lightbox-counter');
+
+        function openLightbox(index) {
+            currentPhotoIndex = index;
+            updateLightboxContent();
+            lightboxModal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightboxModal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        function navigateLightbox(step) {
+            currentPhotoIndex = (currentPhotoIndex + step + galleryPhotos.length) % galleryPhotos.length;
+            updateLightboxContent();
+        }
+
+        function updateLightboxContent() {
+            const item = galleryPhotos[currentPhotoIndex];
+            lightboxImg.onerror = function() {
+                this.onerror = null;
+                this.src = item.fallback;
+            };
+            lightboxImg.src = item.src;
+            lightboxImg.alt = item.title;
+            lightboxTitle.textContent = item.title;
+            lightboxCaption.textContent = item.caption;
+            lightboxCounter.textContent = `Photo ${currentPhotoIndex + 1} of ${galleryPhotos.length} • 10th International Abilympics France 2023`;
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (lightboxModal.classList.contains('hidden')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowRight') navigateLightbox(1);
+            if (e.key === 'ArrowLeft') navigateLightbox(-1);
+        });
+
+        // Complete Filmography Data (MY WORK.docx)
+        const worksData = [
+            // CINEMA
+            { title: "Kistimaat", category: "cinema", type: "Feature Cinema", director: "Ashiqur Rahman", client: "Tiger Media / Theatrical", role: "Film Video Editor" },
+            { title: "Shedin Brishti Chilo", category: "cinema", type: "Feature Cinema", director: "Shahin Sumon", client: "Theatrical Release", role: "Film Video Editor" },
+            { title: "Rup Gawal", category: "cinema", type: "Feature Cinema", director: "Habibur Rahman Habib", client: "Sublime Media", role: "Title & Subtitle Editor" },
+
+            // TV DRAMA (SERIAL & SINGLE)
+            { title: "Amader Sherlock Holmes (EP 01–75)", category: "drama", type: "Serial Drama", director: "Arif A Ahnaf, Partho Sorkar & Golam Muktadir", client: "Channel 9", role: "Editor" },
+            { title: "Jol Pori (Eid Special 6 Ep)", category: "drama", type: "Serial Drama", director: "Sumon Anwar", client: "RTV", role: "Editor" },
+            { title: "Golok Dhadha (Eid Special 6 Ep)", category: "drama", type: "Serial Drama", director: "Iftekhar Ahmed Fahmi", client: "RTV", role: "Editor" },
+            { title: "Gangster (EP 01–04)", category: "drama", type: "Serial Drama", director: "Ashiqur Rahman", client: "Intrac Film & Production", role: "Editor" },
+            { title: "Khoy / Gazi Gaush / Khun O Otopor", category: "drama", type: "Serial Drama", director: "Masud Rahman, Faruk Khan Titu & Khan M. Badruddin", client: "RTV, Sublime Media & Boishakhi TV", role: "Editor" },
+            { title: "Alpona Kajal", category: "drama", type: "Single Drama", director: "Ashfaque Nipun", client: "NTV", role: "Editor" },
+            { title: "The Fortune / Old Dairy / Ice-Cream / Bindutei Fera", category: "drama", type: "Single Drama", director: "Mabrur Rashid Bannah", client: "NTV, Channel 24 & Desh TV", role: "Editor" },
+            { title: "Jora Shalik / Tithir Prottborton / Tomakei Chi", category: "drama", type: "Single Drama", director: "Sumon Anwar", client: "Boishakhi TV & Channel i", role: "Editor" },
+            { title: "Mr. Pashan (Part 1)", category: "drama", type: "Single Drama", director: "Himel Ashraf", client: "RTV", role: "Editor" },
+            { title: "Atonko", category: "drama", type: "Single Drama", director: "Arannya Anwar", client: "Maasranga Television", role: "Editor" },
+            { title: "Baba / Shong Shoy / Shobuj Dayai", category: "drama", type: "Single Drama", director: "Jahedul Karim & Sumon Anwar", client: "Bangladesh Television (BTV) & Boishakhi TV", role: "Editor" },
+            { title: "19 Botshor Por / Kalo Bag O Ekti Raater Golpo", category: "drama", type: "Single Drama", director: "Partho Sorkar & Golam Muktadir", client: "NTV & Maasranga Television", role: "Editor" },
+
+            // TELEFILMS
+            { title: "Bineshuta", category: "telefilm", type: "Telefilm", director: "Sumon Anwar", client: "NTV", role: "Editor" },
+            { title: "Ayeshar Ety Katha", category: "telefilm", type: "Telefilm", director: "Sumon Anwar", client: "Desh TV", role: "Editor" },
+            { title: "Nilpori Nilanjona", category: "telefilm", type: "Telefilm", director: "Shihab Shaheen", client: "NTV", role: "Editor" },
+            { title: "Aien O Rumper Golpo (Part 1 & Part 2: Rise of Evil)", category: "telefilm", type: "Telefilm", director: "Mabrur Rashid Bannah", client: "SATV", role: "Editor" },
+            { title: "Addiction", category: "telefilm", type: "Telefilm", director: "Shafayet Mansoor Rana", client: "NTV", role: "Editor" },
+            { title: "Kagojer Camera", category: "telefilm", type: "Telefilm", director: "Goutam Koiri", client: "Cine Man", role: "Editor" },
+            { title: "Shes Prohor", category: "telefilm", type: "Telefilm", director: "Badruzzaman Shuvo", client: "Asian TV", role: "Editor" },
+
+            // TVC (ONLINE & OFFLINE)
+            { title: "Bengal Plastic Chair & Bengal Fresh & Safe", category: "tvc", type: "TVC (On-Line Edit)", director: "Towhid Mitul", client: "Film Shop / Bengal Group", role: "On-Line Editor" },
+            { title: "Thai Food Noodles & Thai Food Chanachur", category: "tvc", type: "TVC (On-Line Edit)", director: "Towhid Mitul", client: "Film Shop", role: "On-Line Editor" },
+            { title: "Tibet Tooth Powder & Today Milk Powder", category: "tvc", type: "TVC (On-Line Edit)", director: "Towhid Mitul", client: "Film Shop", role: "On-Line Editor" },
+            { title: "Kishwan Custard Cake (1 & 2) & EG Pump", category: "tvc", type: "TVC (On-Line Edit)", director: "Towhid Mitul", client: "Film Shop", role: "On-Line Editor" },
+            { title: "Lion Shoes & Ahsania Mission Cancer Hospital Lottery", category: "tvc", type: "TVC (Off-Line Edit)", director: "Moeen Karim & Masum Aziz", client: "Commercial / Ahsania Mission", role: "Off-Line Editor" },
+
+            // DOCUMENTARIES
+            { title: "Ramu & Ukhiya (BD Army Project)", category: "documentary", type: "Documentary", director: "Amlan Biswas", client: "Bangladesh Army Project", role: "Editor" },
+            { title: "CTG Flyover (BD Army Project)", category: "documentary", type: "Documentary", director: "Amlan Biswas", client: "Bangladesh Army Project", role: "Editor" },
+            { title: "CLDRR", category: "documentary", type: "Documentary", director: "Faruk Khan Titu", client: "Development Documentary", role: "Editor" },
+            { title: "Hope Foundation & Joy Banglar Joy Jatra", category: "documentary", type: "Documentary", director: "Salma Khan, Zulkar Khan & Mahidul Islam", client: "Documentary Release", role: "Editor" },
+
+            // SHORT FILMS
+            { title: "Black & Run (Disability Rights)", category: "shortfilm", type: "Short Film (Director)", director: "Joshim Ahmmed Diganta", client: "CSID Production", role: "Director & Editor" },
+            { title: "Voy / Bad Habit / Khola Khabar", category: "shortfilm", type: "Short Film", director: "Ichchey Media", client: "International Children's Film Festival", role: "Editor" },
+            { title: "Eakushy / Changing Mind / Opekkha", category: "shortfilm", type: "Short Film", director: "Uttom Kumar, Amirul Islam Sujan & Shazzad Hossain", client: "Festival Screening", role: "Editor" },
+
+            // TV PROGRAMS & SPORTS COMPILATION
+            { title: "ICC T20 World Cup 2024 & ICC Champions Trophy", category: "tvprogram", type: "Broadcast Sports", director: "Program Dept, Nagorik TV", client: "Nagorik Television", role: "Highlights, Pre & Post Show Editor" },
+            { title: "Momtajer Kichu Kotha, Kichu Gaan", category: "tvprogram", type: "TV Program", director: "Ruhina Tasmin Anu", client: "ATN Bangla", role: "Editor" },
+            { title: "Eito Jibon", category: "tvprogram", type: "TV Program", director: "Sayduzzaman Mithu", client: "Channel 24", role: "Editor" }
+        ];
+
+        const worksGrid = document.getElementById('works-grid');
+        const filterButtons = document.querySelectorAll('.filter-btn');
+
+        function getBadgeColor(category) {
+            switch(category) {
+                case 'cinema': return 'bg-goldAccent/15 text-amber-300 border-goldAccent/35';
+                case 'drama': return 'bg-cyanAccent/15 text-cyanAccent border-cyanAccent/35';
+                case 'telefilm': return 'bg-blue-500/15 text-blue-300 border-blue-500/35';
+                case 'tvc': return 'bg-purple-500/15 text-purple-300 border-purple-500/35';
+                case 'documentary': return 'bg-emerald-500/15 text-emerald-300 border-emerald-500/35';
+                case 'shortfilm': return 'bg-rose-500/15 text-rose-300 border-rose-500/35';
+                case 'tvprogram': return 'bg-teal-500/15 text-teal-300 border-teal-500/35';
+                default: return 'bg-gray-800 text-gray-300 border-gray-700';
+            }
+        }
+
+        function renderWorks(filter = 'all') {
+            worksGrid.innerHTML = '';
+            const filtered = filter === 'all' ? worksData : worksData.filter(item => item.category === filter);
+
+            filtered.forEach(work => {
+                const badgeStyle = getBadgeColor(work.category);
+                const card = document.createElement('div');
+                card.className = 'glass-card rounded-2xl p-5 sm:p-6 flex flex-col justify-between';
+                card.innerHTML = `
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-full text-[11px] font-bold border ${badgeStyle}">
+                                ${work.type}
+                            </span>
+                            <span class="text-[11px] font-semibold text-gray-400">${work.role}</span>
+                        </div>
+                        <h3 class="text-base sm:text-lg font-bold text-white leading-snug mb-2">${work.title}</h3>
+                    </div>
+                    <div class="pt-3.5 mt-3 border-t border-gray-800/80 space-y-1 text-xs text-gray-400">
+                        <p><span class="text-gray-500 font-semibold">Director:</span> <span class="text-gray-200">${work.director}</span></p>
+                        <p><span class="text-gray-500 font-semibold">Client / Channel:</span> <span class="text-cyanAccent">${work.client}</span></p>
+                    </div>
+                `;
+                worksGrid.appendChild(card);
+            });
+        }
+
+        renderWorks('all');
+
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.className = 'filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-dark-800 text-gray-300 border border-gray-700 hover:border-cyanAccent/50 transition-all';
+                });
+                btn.className = 'filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-cyanAccent text-dark-950 shadow-md shadow-cyanAccent/20 transition-all';
+                renderWorks(btn.getAttribute('data-filter'));
+            });
+        });
+
+        // Copy Email to Clipboard (execCommand for iframe safety)
+        function copyEmail() {
+            const email = 'joshim.a.diganta@gmail.com';
+            const tempInput = document.createElement('input');
+            tempInput.value = email;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const feedback = document.getElementById('copy-feedback');
+            feedback.classList.remove('hidden');
+            setTimeout(() => {
+                feedback.classList.add('hidden');
+            }, 3000);
+        }
+
+        // Interactive Contact Form Handler (No alert())
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('sender-name').value.trim();
+            const email = document.getElementById('sender-email').value.trim();
+            const service = document.getElementById('project-type').value;
+            const message = document.getElementById('sender-message').value.trim();
+
+            const statusBox = document.getElementById('form-status');
+            const statusText = document.getElementById('form-status-text');
+
+            statusText.textContent = `Thank you, ${name}! Opening your email client to send your ${service} inquiry to Joshim Ahmmed Diganta.`;
+            statusBox.classList.remove('hidden');
+
+            const mailtoSubject = encodeURIComponent(`Portfolio Inquiry: ${service} — from ${name}`);
+            const mailtoBody = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nService: ${service}\n\nMessage:\n${message}`);
+            
+            setTimeout(() => {
+                window.location.href = `mailto:joshim.a.diganta@gmail.com?subject=${mailtoSubject}&body=${mailtoBody}`;
+            }, 650);
+        });
+
+        // Scroll Reveal Observer
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.08 });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+    </script>
+</body>
+</html>
